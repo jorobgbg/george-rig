@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE FixtureDefinition>
+<FixtureDefinition xmlns="http://www.qlcplus.org/FixtureDefinition">
+ <Creator><Name>Q Light Controller Plus</Name><Version>4.14.4</Version><Author>Tim for George 29 Dec 2026</Author></Creator>
+ <Manufacturer>Alien</Manufacturer>
+ <Model>18x3W Pixel Bar 54CH</Model>
+ <Type>LED Bar (Pixels)</Type>
+ <Channel Name="LED1 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED1 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED1 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED2 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED2 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED2 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED3 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED3 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED3 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED4 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED4 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED4 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED5 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED5 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED5 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED6 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED6 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED6 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED7 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED7 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED7 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED8 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED8 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED8 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED9 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED9 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED9 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED10 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED10 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED10 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED11 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED11 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED11 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED12 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED12 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED12 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED13 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED13 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED13 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED14 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED14 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED14 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED15 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED15 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED15 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED16 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED16 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED16 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED17 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED17 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED17 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Channel Name="LED18 Red"><Group Byte="0">Red</Group><Capability Min="0" Max="255">Red intensity</Capability></Channel>
+ <Channel Name="LED18 Green"><Group Byte="0">Green</Group><Capability Min="0" Max="255">Green intensity</Capability></Channel>
+ <Channel Name="LED18 Blue"><Group Byte="0">Blue</Group><Capability Min="0" Max="255">Blue intensity</Capability></Channel>
+ <Mode Name="54 Channel"><Channel Number="0">LED1 Red</Channel><Channel Number="1">LED1 Green</Channel><Channel Number="2">LED1 Blue</Channel><Channel Number="3">LED2 Red</Channel><Channel Number="4">LED2 Green</Channel><Channel Number="5">LED2 Blue</Channel><Channel Number="6">LED3 Red</Channel><Channel Number="7">LED3 Green</Channel><Channel Number="8">LED3 Blue</Channel><Channel Number="9">LED4 Red</Channel><Channel Number="10">LED4 Green</Channel><Channel Number="11">LED4 Blue</Channel><Channel Number="12">LED5 Red</Channel><Channel Number="13">LED5 Green</Channel><Channel Number="14">LED5 Blue</Channel><Channel Number="15">LED6 Red</Channel><Channel Number="16">LED6 Green</Channel><Channel Number="17">LED6 Blue</Channel><Channel Number="18">LED7 Red</Channel><Channel Number="19">LED7 Green</Channel><Channel Number="20">LED7 Blue</Channel><Channel Number="21">LED8 Red</Channel><Channel Number="22">LED8 Green</Channel><Channel Number="23">LED8 Blue</Channel><Channel Number="24">LED9 Red</Channel><Channel Number="25">LED9 Green</Channel><Channel Number="26">LED9 Blue</Channel><Channel Number="27">LED10 Red</Channel><Channel Number="28">LED10 Green</Channel><Channel Number="29">LED10 Blue</Channel><Channel Number="30">LED11 Red</Channel><Channel Number="31">LED11 Green</Channel><Channel Number="32">LED11 Blue</Channel><Channel Number="33">LED12 Red</Channel><Channel Number="34">LED12 Green</Channel><Channel Number="35">LED12 Blue</Channel><Channel Number="36">LED13 Red</Channel><Channel Number="37">LED13 Green</Channel><Channel Number="38">LED13 Blue</Channel><Channel Number="39">LED14 Red</Channel><Channel Number="40">LED14 Green</Channel><Channel Number="41">LED14 Blue</Channel><Channel Number="42">LED15 Red</Channel><Channel Number="43">LED15 Green</Channel><Channel Number="44">LED15 Blue</Channel><Channel Number="45">LED16 Red</Channel><Channel Number="46">LED16 Green</Channel><Channel Number="47">LED16 Blue</Channel><Channel Number="48">LED17 Red</Channel><Channel Number="49">LED17 Green</Channel><Channel Number="50">LED17 Blue</Channel><Channel Number="51">LED18 Red</Channel><Channel Number="52">LED18 Green</Channel><Channel Number="53">LED18 Blue</Channel></Mode>
+</FixtureDefinition>
