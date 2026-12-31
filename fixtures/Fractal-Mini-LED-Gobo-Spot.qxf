@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE FixtureDefinition>
+<FixtureDefinition xmlns="http://www.qlcplus.org/FixtureDefinition">
+ <Creator><Name>Q Light Controller Plus</Name><Version>4.14.4</Version><Author>Tim for George, 18 Dec 2026, map from fixtures.md / build_oscar_v19.py</Author></Creator>
+ <Manufacturer>Fractal</Manufacturer>
+ <Model>Mini LED Gobo Spot</Model>
+ <Type>Moving Head</Type>
+ <Channel Name="Pan" Preset="PositionPan" />
+ <Channel Name="Pan Fine" Preset="PositionPanFine" />
+ <Channel Name="Tilt" Preset="PositionTilt" />
+ <Channel Name="Tilt Fine" Preset="PositionTiltFine" />
+ <Channel Name="Color Wheel"><Group Byte="0">Colour</Group><Capability Min="0" Max="255">White/red/yellow/blue/green/orange/pink/cyan/rainbow (0 = white)</Capability></Channel>
+ <Channel Name="Gobo Wheel"><Group Byte="0">Gobo</Group><Capability Min="0" Max="255">7 gobos + scroll (0 = open)</Capability></Channel>
+ <Channel Name="Strobe" Preset="ShutterStrobeSlowFast" />
+ <Channel Name="Dimmer" Preset="IntensityMasterDimmer" />
+ <Channel Name="PT Speed"><Group Byte="0">Speed</Group><Capability Min="0" Max="255">Fast to slow</Capability></Channel>
+ <Channel Name="Auto/Sound"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">Auto/sound (0 = DMX)</Capability></Channel>
+ <Channel Name="Reset"><Group Byte="0">Maintenance</Group><Capability Min="0" Max="255">Reset</Capability></Channel>
+ <Mode Name="11 Channel">
+  <Channel Number="0">Pan</Channel><Channel Number="1">Pan Fine</Channel><Channel Number="2">Tilt</Channel><Channel Number="3">Tilt Fine</Channel><Channel Number="4">Color Wheel</Channel><Channel Number="5">Gobo Wheel</Channel><Channel Number="6">Strobe</Channel><Channel Number="7">Dimmer</Channel><Channel Number="8">PT Speed</Channel><Channel Number="9">Auto/Sound</Channel><Channel Number="10">Reset</Channel>
+ </Mode>
+ <Physical><Bulb Type="LED" Lumens="0" ColourTemperature="0" /><Dimensions Weight="0" Width="0" Height="0" Depth="0" /><Lens Name="Other" DegreesMin="0" DegreesMax="0" /><Focus Type="Fixed" PanMax="540" TiltMax="270" /><Technical PowerConsumption="0" DmxConnector="3-pin" /></Physical>
+</FixtureDefinition>

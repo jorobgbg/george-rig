@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE FixtureDefinition>
+<FixtureDefinition xmlns="http://www.qlcplus.org/FixtureDefinition">
+ <Creator><Name>Q Light Controller Plus</Name><Version>4.14.4</Version><Author>Tim for George, SHEHDS 8x12W RGBW beam bar manual found online 15 Dec 2026, matches his manual photos</Author></Creator>
+ <Manufacturer>SHEHDS</Manufacturer>
+ <Model>Beam Bar 8x12W RGBW</Model>
+ <Type>Color Changer</Type>
+ <Channel Name="Horizontal" Preset="PositionTilt" />
+ <Channel Name="Horizontal Speed"><Group Byte="0">Speed</Group><Capability Min="0" Max="255">Speed</Capability></Channel>
+ <Channel Name="Built-in Effect"><Group Byte="0">Effect</Group><Capability Min="0" Max="10">No effect</Capability><Capability Min="11" Max="20">Built-in effect 1</Capability><Capability Min="21" Max="31">Built-in effect 2</Capability><Capability Min="32" Max="42">Built-in effect 3</Capability><Capability Min="43" Max="53">Built-in effect 4</Capability><Capability Min="54" Max="64">Built-in effect 5</Capability><Capability Min="65" Max="75">Built-in effect 6</Capability><Capability Min="76" Max="86">Built-in effect 7</Capability><Capability Min="87" Max="97">Built-in effect 8</Capability><Capability Min="98" Max="108">Built-in effect 9</Capability><Capability Min="109" Max="119">Built-in effect 10</Capability><Capability Min="120" Max="130">Built-in effect 11</Capability><Capability Min="131" Max="141">Built-in effect 12</Capability><Capability Min="142" Max="152">Built-in effect 13</Capability><Capability Min="153" Max="163">Built-in effect 14</Capability><Capability Min="164" Max="174">Built-in effect 15</Capability><Capability Min="175" Max="185">Built-in effect 16</Capability><Capability Min="186" Max="196">Built-in effect 17</Capability><Capability Min="197" Max="207">Built-in effect 18</Capability><Capability Min="208" Max="218">Built-in effect 19</Capability><Capability Min="219" Max="229">Built-in effect 20</Capability><Capability Min="230" Max="240">Built-in effect 21</Capability><Capability Min="241" Max="250">Built-in effect 22</Capability><Capability Min="251" Max="255">Voice control effect</Capability></Channel>
+ <Channel Name="Effect Speed"><Group Byte="0">Speed</Group><Capability Min="0" Max="255">Effect speed</Capability></Channel>
+ <Channel Name="Dimmer" Preset="IntensityMasterDimmer" />
+ <Channel Name="Strobe" Preset="ShutterStrobeSlowFast" />
+ <Channel Name="BAR1 Red" Preset="IntensityRed" />
+ <Channel Name="BAR1 Green" Preset="IntensityGreen" />
+ <Channel Name="BAR1 Blue" Preset="IntensityBlue" />
+ <Channel Name="BAR1 White" Preset="IntensityWhite" />
+ <Channel Name="BAR2 Red" Preset="IntensityRed" />
+ <Channel Name="BAR2 Green" Preset="IntensityGreen" />
+ <Channel Name="BAR2 Blue" Preset="IntensityBlue" />
+ <Channel Name="BAR2 White" Preset="IntensityWhite" />
+ <Channel Name="BAR3 Red" Preset="IntensityRed" />
+ <Channel Name="BAR3 Green" Preset="IntensityGreen" />
+ <Channel Name="BAR3 Blue" Preset="IntensityBlue" />
+ <Channel Name="BAR3 White" Preset="IntensityWhite" />
+ <Channel Name="BAR4 Red" Preset="IntensityRed" />
+ <Channel Name="BAR4 Green" Preset="IntensityGreen" />
+ <Channel Name="BAR4 Blue" Preset="IntensityBlue" />
+ <Channel Name="BAR4 White" Preset="IntensityWhite" />
+ <Channel Name="BAR5 Red" Preset="IntensityRed" />
+ <Channel Name="BAR5 Green" Preset="IntensityGreen" />
+ <Channel Name="BAR5 Blue" Preset="IntensityBlue" />
+ <Channel Name="BAR5 White" Preset="IntensityWhite" />
+ <Channel Name="BAR6 Red" Preset="IntensityRed" />
+ <Channel Name="BAR6 Green" Preset="IntensityGreen" />
+ <Channel Name="BAR6 Blue" Preset="IntensityBlue" />
+ <Channel Name="BAR6 White" Preset="IntensityWhite" />
+ <Channel Name="BAR7 Red" Preset="IntensityRed" />
+ <Channel Name="BAR7 Green" Preset="IntensityGreen" />
+ <Channel Name="BAR7 Blue" Preset="IntensityBlue" />
+ <Channel Name="BAR7 White" Preset="IntensityWhite" />
+ <Channel Name="BAR8 Red" Preset="IntensityRed" />
+ <Channel Name="BAR8 Green" Preset="IntensityGreen" />
+ <Channel Name="BAR8 Blue" Preset="IntensityBlue" />
+ <Channel Name="BAR8 White" Preset="IntensityWhite" />
+ <Channel Name="Red" Preset="IntensityRed" />
+ <Channel Name="Green" Preset="IntensityGreen" />
+ <Channel Name="Blue" Preset="IntensityBlue" />
+ <Channel Name="White" Preset="IntensityWhite" />
+ <Mode Name="38 Channel">
+  <Channel Number="0">Horizontal</Channel><Channel Number="1">Horizontal Speed</Channel><Channel Number="2">Built-in Effect</Channel><Channel Number="3">Effect Speed</Channel><Channel Number="4">Dimmer</Channel><Channel Number="5">Strobe</Channel><Channel Number="6">BAR1 Red</Channel><Channel Number="7">BAR1 Green</Channel><Channel Number="8">BAR1 Blue</Channel><Channel Number="9">BAR1 White</Channel><Channel Number="10">BAR2 Red</Channel><Channel Number="11">BAR2 Green</Channel><Channel Number="12">BAR2 Blue</Channel><Channel Number="13">BAR2 White</Channel><Channel Number="14">BAR3 Red</Channel><Channel Number="15">BAR3 Green</Channel><Channel Number="16">BAR3 Blue</Channel><Channel Number="17">BAR3 White</Channel><Channel Number="18">BAR4 Red</Channel><Channel Number="19">BAR4 Green</Channel><Channel Number="20">BAR4 Blue</Channel><Channel Number="21">BAR4 White</Channel><Channel Number="22">BAR5 Red</Channel><Channel Number="23">BAR5 Green</Channel><Channel Number="24">BAR5 Blue</Channel><Channel Number="25">BAR5 White</Channel><Channel Number="26">BAR6 Red</Channel><Channel Number="27">BAR6 Green</Channel><Channel Number="28">BAR6 Blue</Channel><Channel Number="29">BAR6 White</Channel><Channel Number="30">BAR7 Red</Channel><Channel Number="31">BAR7 Green</Channel><Channel Number="32">BAR7 Blue</Channel><Channel Number="33">BAR7 White</Channel><Channel Number="34">BAR8 Red</Channel><Channel Number="35">BAR8 Green</Channel><Channel Number="36">BAR8 Blue</Channel><Channel Number="37">BAR8 White</Channel>
+ </Mode>
+ <Mode Name="9 Channel">
+  <Channel Number="0">Horizontal</Channel><Channel Number="1">Horizontal Speed</Channel><Channel Number="2">Built-in Effect</Channel><Channel Number="3">Effect Speed</Channel><Channel Number="4">Dimmer</Channel><Channel Number="5">Red</Channel><Channel Number="6">Green</Channel><Channel Number="7">Blue</Channel><Channel Number="8">White</Channel>
+ </Mode>
+ <Physical><Bulb Type="LED" Lumens="0" ColourTemperature="0" /><Dimensions Weight="0" Width="0" Height="0" Depth="0" /><Lens Name="Other" DegreesMin="0" DegreesMax="0" /><Focus Type="Fixed" PanMax="0" TiltMax="180" /><Technical PowerConsumption="96" DmxConnector="3-pin" /></Physical>
+</FixtureDefinition>
