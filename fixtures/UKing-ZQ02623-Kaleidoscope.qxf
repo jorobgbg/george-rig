@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE FixtureDefinition>
+<FixtureDefinition xmlns="http://www.qlcplus.org/FixtureDefinition">
+ <Creator><Name>Q Light Controller Plus</Name><Version>4.14.4</Version><Author>Tim for George, from ZQ02623 manual</Author></Creator>
+ <Manufacturer>UKing</Manufacturer>
+ <Model>ZQ02623 Kaleidoscope</Model>
+ <Type>Effect</Type>
+ <Channel Name="X Axis" Preset="PositionPan" />
+ <Channel Name="X Speed"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">X Speed</Capability></Channel>
+ <Channel Name="Kaleidoscope Rotate"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">Kaleidoscope Rotate</Capability></Channel>
+ <Channel Name="Beam 1"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">Beam 1</Capability></Channel>
+ <Channel Name="Beam 2"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">Beam 2</Capability></Channel>
+ <Channel Name="Beam 3"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">Beam 3</Capability></Channel>
+ <Channel Name="Beam 4"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">Beam 4</Capability></Channel>
+ <Channel Name="Beam 5"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">Beam 5</Capability></Channel>
+ <Channel Name="Beam 6"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">Beam 6</Capability></Channel>
+ <Channel Name="Dimmer" Preset="IntensityMasterDimmer" />
+ <Channel Name="Strobe" Preset="ShutterStrobeSlowFast" />
+ <Channel Name="Kaleido Red" Preset="IntensityRed" />
+ <Channel Name="Kaleido Green" Preset="IntensityGreen" />
+ <Channel Name="Kaleido Blue" Preset="IntensityBlue" />
+ <Channel Name="Kaleido White" Preset="IntensityWhite" />
+ <Channel Name="Beam Red" Preset="IntensityRed" />
+ <Channel Name="Beam Green" Preset="IntensityGreen" />
+ <Channel Name="Beam Blue" Preset="IntensityBlue" />
+ <Channel Name="Beam White" Preset="IntensityWhite" />
+ <Channel Name="Red Laser"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">Red Laser</Capability></Channel>
+ <Channel Name="Green Laser"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">Green Laser</Capability></Channel>
+ <Channel Name="White Flash"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">White Flash</Capability></Channel>
+ <Channel Name="Gold Flash"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">Gold Flash</Capability></Channel>
+ <Channel Name="Macro"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">Macro</Capability></Channel>
+ <Mode Name="24 Channel">
+  <Channel Number="0">X Axis</Channel>
+  <Channel Number="1">X Speed</Channel>
+  <Channel Number="2">Kaleidoscope Rotate</Channel>
+  <Channel Number="3">Beam 1</Channel>
+  <Channel Number="4">Beam 2</Channel>
+  <Channel Number="5">Beam 3</Channel>
+  <Channel Number="6">Beam 4</Channel>
+  <Channel Number="7">Beam 5</Channel>
+  <Channel Number="8">Beam 6</Channel>
+  <Channel Number="9">Dimmer</Channel>
+  <Channel Number="10">Strobe</Channel>
+  <Channel Number="11">Kaleido Red</Channel>
+  <Channel Number="12">Kaleido Green</Channel>
+  <Channel Number="13">Kaleido Blue</Channel>
+  <Channel Number="14">Kaleido White</Channel>
+  <Channel Number="15">Beam Red</Channel>
+  <Channel Number="16">Beam Green</Channel>
+  <Channel Number="17">Beam Blue</Channel>
+  <Channel Number="18">Beam White</Channel>
+  <Channel Number="19">Red Laser</Channel>
+  <Channel Number="20">Green Laser</Channel>
+  <Channel Number="21">White Flash</Channel>
+  <Channel Number="22">Gold Flash</Channel>
+  <Channel Number="23">Macro</Channel>
+ </Mode>
+ <Physical><Bulb Type="LED" Lumens="0" ColourTemperature="0" /><Dimensions Weight="0" Width="0" Height="0" Depth="0" /><Lens Name="Other" DegreesMin="0" DegreesMax="0" /><Focus Type="Fixed" PanMax="540" TiltMax="180" /><Technical PowerConsumption="0" DmxConnector="3-pin" /></Physical>
+</FixtureDefinition>

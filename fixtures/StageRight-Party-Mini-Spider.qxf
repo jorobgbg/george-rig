@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE FixtureDefinition>
+<FixtureDefinition xmlns="http://www.qlcplus.org/FixtureDefinition">
+ <Creator><Name>Q Light Controller Plus</Name><Version>4.14.4</Version><Author>Tim for George, from Stage Right Party Mini-Spider manual P/N 612980</Author></Creator>
+ <Manufacturer>Stage Right</Manufacturer>
+ <Model>Party Mini-Spider</Model>
+ <Type>Effect</Type>
+ <Channel Name="Motor 1"><Group Byte="0">Position</Group><Capability Min="0" Max="255">Motor 1 control 0-135 degrees</Capability></Channel>
+ <Channel Name="Motor 2"><Group Byte="0">Position</Group><Capability Min="0" Max="255">Motor 2 control 0-135 degrees</Capability></Channel>
+ <Channel Name="Dimmer" Preset="IntensityMasterDimmer" />
+ <Channel Name="Strobe"><Group Byte="0">Shutter</Group><Capability Min="0" Max="9">No strobe</Capability><Capability Min="10" Max="255">Strobe slow to fast</Capability></Channel>
+ <Channel Name="LED 1 Dimmer"><Group Byte="0">Intensity</Group><Capability Min="0" Max="255">LED 1 dimming</Capability></Channel>
+ <Channel Name="LED 2 Dimmer"><Group Byte="0">Intensity</Group><Capability Min="0" Max="255">LED 2 dimming</Capability></Channel>
+ <Channel Name="LED 3 Dimmer"><Group Byte="0">Intensity</Group><Capability Min="0" Max="255">LED 3 dimming</Capability></Channel>
+ <Channel Name="LED 4 Dimmer"><Group Byte="0">Intensity</Group><Capability Min="0" Max="255">LED 4 dimming</Capability></Channel>
+ <Channel Name="LED 5 Dimmer"><Group Byte="0">Intensity</Group><Capability Min="0" Max="255">LED 5 dimming</Capability></Channel>
+ <Channel Name="LED 6 Dimmer"><Group Byte="0">Intensity</Group><Capability Min="0" Max="255">LED 6 dimming</Capability></Channel>
+ <Channel Name="LED 7 Dimmer"><Group Byte="0">Intensity</Group><Capability Min="0" Max="255">LED 7 dimming</Capability></Channel>
+ <Channel Name="LED 8 Dimmer"><Group Byte="0">Intensity</Group><Capability Min="0" Max="255">LED 8 dimming</Capability></Channel>
+ <Channel Name="Effect 15CH"><Group Byte="0">Effect</Group><Capability Min="0" Max="7">No effect</Capability><Capability Min="8" Max="17">Effect 1</Capability><Capability Min="18" Max="27">Effect 2</Capability><Capability Min="28" Max="37">Effect 3</Capability><Capability Min="38" Max="47">Effect 4</Capability><Capability Min="48" Max="57">Effect 5</Capability><Capability Min="58" Max="67">Effect 6</Capability><Capability Min="68" Max="77">Effect 7</Capability><Capability Min="78" Max="87">Effect 8</Capability><Capability Min="88" Max="97">Effect 9</Capability><Capability Min="98" Max="107">Effect 10</Capability><Capability Min="108" Max="117">Effect 11</Capability><Capability Min="118" Max="127">Effect 12</Capability><Capability Min="128" Max="136">Effect 13</Capability><Capability Min="137" Max="146">Effect 14</Capability><Capability Min="147" Max="156">Effect 15</Capability><Capability Min="157" Max="166">Effect 16</Capability><Capability Min="167" Max="176">Effect 17</Capability><Capability Min="177" Max="186">Effect 18</Capability><Capability Min="187" Max="196">Effect 19</Capability><Capability Min="197" Max="206">Effect 20</Capability><Capability Min="207" Max="216">Effect 21</Capability><Capability Min="217" Max="226">Effect 22</Capability><Capability Min="227" Max="236">Effect 23</Capability><Capability Min="237" Max="246">Effect 24 (automatic multi-effects)</Capability></Channel>
+ <Channel Name="Effect 7CH"><Group Byte="0">Effect</Group><Capability Min="0" Max="7">No effect</Capability><Capability Min="8" Max="17">Effect 1</Capability><Capability Min="18" Max="27">Effect 2</Capability><Capability Min="28" Max="37">Effect 3</Capability><Capability Min="38" Max="47">Effect 4</Capability><Capability Min="48" Max="57">Effect 5</Capability><Capability Min="58" Max="67">Effect 6</Capability><Capability Min="68" Max="77">Effect 7</Capability><Capability Min="78" Max="87">Effect 8</Capability><Capability Min="88" Max="97">Effect 9</Capability><Capability Min="98" Max="107">Effect 10</Capability><Capability Min="108" Max="117">Effect 11</Capability><Capability Min="118" Max="127">Effect 12</Capability><Capability Min="128" Max="136">Effect 13</Capability><Capability Min="137" Max="146">Effect 14</Capability><Capability Min="147" Max="156">Effect 15</Capability><Capability Min="157" Max="166">Effect 16</Capability><Capability Min="167" Max="176">Effect 17</Capability><Capability Min="177" Max="186">Effect 18</Capability><Capability Min="187" Max="196">Effect 19</Capability><Capability Min="197" Max="206">Effect 20</Capability><Capability Min="207" Max="216">Effect 21</Capability><Capability Min="217" Max="226">Effect 22</Capability><Capability Min="227" Max="236">Effect 23</Capability><Capability Min="237" Max="246">Effect 24 (automatic multi-effects)</Capability><Capability Min="247" Max="255">Effect 25 (sound activated effect change)</Capability></Channel>
+ <Channel Name="Effect Speed"><Group Byte="0">Speed</Group><Capability Min="0" Max="255">Effect speed fast to slow</Capability></Channel>
+ <Channel Name="Reset"><Group Byte="0">Maintenance</Group><Capability Min="0" Max="240">No effect</Capability><Capability Min="241" Max="255">Unit reset</Capability></Channel>
+ <Mode Name="15 Channel">
+  <Channel Number="0">Motor 1</Channel><Channel Number="1">Motor 2</Channel><Channel Number="2">Dimmer</Channel><Channel Number="3">Strobe</Channel>
+  <Channel Number="4">LED 1 Dimmer</Channel>
+  <Channel Number="5">LED 2 Dimmer</Channel>
+  <Channel Number="6">LED 3 Dimmer</Channel>
+  <Channel Number="7">LED 4 Dimmer</Channel>
+  <Channel Number="8">LED 5 Dimmer</Channel>
+  <Channel Number="9">LED 6 Dimmer</Channel>
+  <Channel Number="10">LED 7 Dimmer</Channel>
+  <Channel Number="11">LED 8 Dimmer</Channel>
+  <Channel Number="12">Effect 15CH</Channel><Channel Number="13">Effect Speed</Channel><Channel Number="14">Reset</Channel>
+ </Mode>
+ <Mode Name="7 Channel">
+  <Channel Number="0">Motor 1</Channel><Channel Number="1">Motor 2</Channel><Channel Number="2">Dimmer</Channel><Channel Number="3">Strobe</Channel><Channel Number="4">Effect 7CH</Channel><Channel Number="5">Effect Speed</Channel><Channel Number="6">Reset</Channel>
+ </Mode>
+ <Physical><Bulb Type="LED" Lumens="0" ColourTemperature="0" /><Dimensions Weight="0" Width="0" Height="0" Depth="0" /><Lens Name="Other" DegreesMin="0" DegreesMax="0" /><Focus Type="Fixed" PanMax="0" TiltMax="135" /><Technical PowerConsumption="24" DmxConnector="3-pin" /></Physical>
+</FixtureDefinition>

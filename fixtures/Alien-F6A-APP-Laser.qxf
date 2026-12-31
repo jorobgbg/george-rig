@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE FixtureDefinition>
+<FixtureDefinition xmlns="http://www.qlcplus.org/FixtureDefinition">
+ <Creator><Name>Q Light Controller Plus</Name><Version>4.14.4</Version><Author>Tim for George, Alien F6A-APP manual Scribd 858083499</Author></Creator>
+ <Manufacturer>Alien</Manufacturer>
+ <Model>F6A-APP RGB Laser</Model>
+ <Type>Laser</Type>
+ <Channel Name="A Switch"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A Switch</Capability></Channel>
+ <Channel Name="A Out-of-bounds"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A Out-of-bounds</Capability></Channel>
+ <Channel Name="A Library"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A Library</Capability></Channel>
+ <Channel Name="A Pattern"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A Pattern</Capability></Channel>
+ <Channel Name="A Zoom"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A Zoom</Capability></Channel>
+ <Channel Name="A Spin"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A Spin</Capability></Channel>
+ <Channel Name="A Horizontal"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A Horizontal</Capability></Channel>
+ <Channel Name="A Vertical"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A Vertical</Capability></Channel>
+ <Channel Name="A X Zoom"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A X Zoom</Capability></Channel>
+ <Channel Name="A Y Zoom"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A Y Zoom</Capability></Channel>
+ <Channel Name="A Color Segmentation"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A Color Segmentation</Capability></Channel>
+ <Channel Name="A Color Change"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A Color Change</Capability></Channel>
+ <Channel Name="A Node/Broken Pen"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A Node/Broken Pen</Capability></Channel>
+ <Channel Name="A Draw Aux"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A Draw Aux</Capability></Channel>
+ <Channel Name="A Draw Control"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A Draw Control</Capability></Channel>
+ <Channel Name="A Deformation Aux"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A Deformation Aux</Capability></Channel>
+ <Channel Name="A Grating"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">A Grating</Capability></Channel>
+ <Channel Name="B Switch"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B Switch</Capability></Channel>
+ <Channel Name="B Out-of-bounds"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B Out-of-bounds</Capability></Channel>
+ <Channel Name="B Library"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B Library</Capability></Channel>
+ <Channel Name="B Pattern"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B Pattern</Capability></Channel>
+ <Channel Name="B Zoom"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B Zoom</Capability></Channel>
+ <Channel Name="B Spin"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B Spin</Capability></Channel>
+ <Channel Name="B Horizontal"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B Horizontal</Capability></Channel>
+ <Channel Name="B Vertical"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B Vertical</Capability></Channel>
+ <Channel Name="B X Zoom"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B X Zoom</Capability></Channel>
+ <Channel Name="B Y Zoom"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B Y Zoom</Capability></Channel>
+ <Channel Name="B Color Segmentation"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B Color Segmentation</Capability></Channel>
+ <Channel Name="B Color Change"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B Color Change</Capability></Channel>
+ <Channel Name="B Node/Broken Pen"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B Node/Broken Pen</Capability></Channel>
+ <Channel Name="B Draw Aux"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B Draw Aux</Capability></Channel>
+ <Channel Name="B Draw Control"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B Draw Control</Capability></Channel>
+ <Channel Name="B Deformation Aux"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B Deformation Aux</Capability></Channel>
+ <Channel Name="B Grating"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">B Grating</Capability></Channel>
+ <Channel Name="6CH Switch"><Group Byte="0">Effect</Group><Capability Min="0" Max="0">Off</Capability><Capability Min="1" Max="255">On</Capability></Channel>
+ <Channel Name="6CH Mode"><Group Byte="0">Effect</Group><Capability Min="0" Max="31">Auto scene</Capability><Capability Min="32" Max="63">Auto sequence</Capability><Capability Min="64" Max="95">Auto mixed</Capability><Capability Min="128" Max="159">Sound scene</Capability><Capability Min="160" Max="191">Sound sequence</Capability><Capability Min="192" Max="223">Sound mixed</Capability></Channel>
+ <Channel Name="6CH Library"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">Library</Capability></Channel>
+ <Channel Name="6CH Scene"><Group Byte="0">Effect</Group><Capability Min="0" Max="255">Scene</Capability></Channel>
+ <Channel Name="6CH Color"><Group Byte="0">Effect</Group><Capability Min="0" Max="31">Own</Capability><Capability Min="32" Max="63">Red</Capability><Capability Min="64" Max="95">Yellow</Capability><Capability Min="96" Max="127">Green</Capability><Capability Min="128" Max="159">Cyan</Capability><Capability Min="160" Max="191">Blue</Capability><Capability Min="192" Max="223">Purple</Capability><Capability Min="224" Max="255">White</Capability></Channel>
+ <Channel Name="6CH Speed"><Group Byte="0">Speed</Group><Capability Min="0" Max="255">Speed</Capability></Channel>
+ <Mode Name="34 Channel A+B">
+  <Channel Number="0">A Switch</Channel>
+  <Channel Number="1">A Out-of-bounds</Channel>
+  <Channel Number="2">A Library</Channel>
+  <Channel Number="3">A Pattern</Channel>
+  <Channel Number="4">A Zoom</Channel>
+  <Channel Number="5">A Spin</Channel>
+  <Channel Number="6">A Horizontal</Channel>
+  <Channel Number="7">A Vertical</Channel>
+  <Channel Number="8">A X Zoom</Channel>
+  <Channel Number="9">A Y Zoom</Channel>
+  <Channel Number="10">A Color Segmentation</Channel>
+  <Channel Number="11">A Color Change</Channel>
+  <Channel Number="12">A Node/Broken Pen</Channel>
+  <Channel Number="13">A Draw Aux</Channel>
+  <Channel Number="14">A Draw Control</Channel>
+  <Channel Number="15">A Deformation Aux</Channel>
+  <Channel Number="16">A Grating</Channel>
+  <Channel Number="17">B Switch</Channel>
+  <Channel Number="18">B Out-of-bounds</Channel>
+  <Channel Number="19">B Library</Channel>
+  <Channel Number="20">B Pattern</Channel>
+  <Channel Number="21">B Zoom</Channel>
+  <Channel Number="22">B Spin</Channel>
+  <Channel Number="23">B Horizontal</Channel>
+  <Channel Number="24">B Vertical</Channel>
+  <Channel Number="25">B X Zoom</Channel>
+  <Channel Number="26">B Y Zoom</Channel>
+  <Channel Number="27">B Color Segmentation</Channel>
+  <Channel Number="28">B Color Change</Channel>
+  <Channel Number="29">B Node/Broken Pen</Channel>
+  <Channel Number="30">B Draw Aux</Channel>
+  <Channel Number="31">B Draw Control</Channel>
+  <Channel Number="32">B Deformation Aux</Channel>
+  <Channel Number="33">B Grating</Channel>
+ </Mode>
+ <Mode Name="6 Channel">
+  <Channel Number="0">6CH Switch</Channel><Channel Number="1">6CH Mode</Channel><Channel Number="2">6CH Library</Channel><Channel Number="3">6CH Scene</Channel><Channel Number="4">6CH Color</Channel><Channel Number="5">6CH Speed</Channel>
+ </Mode>
+ <Physical><Bulb Type="Laser" Lumens="0" ColourTemperature="0" /><Dimensions Weight="1.76" Width="210" Height="90" Depth="170" /><Lens Name="Other" DegreesMin="0" DegreesMax="40" /><Focus Type="Fixed" PanMax="0" TiltMax="0" /><Technical PowerConsumption="20" DmxConnector="3-pin" /></Physical>
+</FixtureDefinition>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE FixtureDefinition>
+<FixtureDefinition xmlns="http://www.qlcplus.org/FixtureDefinition">
+ <Creator><Name>Q Light Controller Plus</Name><Version>4.14.4</Version><Author>Tim for George, from manual photos 15 Dec 2026</Author></Creator>
+ <Manufacturer>Generic</Manufacturer>
+ <Model>Moving Head 4-Eye 8CH</Model>
+ <Type>Moving Head</Type>
+ <Channel Name="Pan" Preset="PositionPan" />
+ <Channel Name="Tilt" Preset="PositionTilt" />
+ <Channel Name="XY Speed"><Group Byte="0">Speed</Group><Capability Min="0" Max="255">Fast to slow</Capability></Channel>
+ <Channel Name="Dimmer" Preset="IntensityMasterDimmer" />
+ <Channel Name="Strobe" Preset="ShutterStrobeSlowFast" />
+ <Channel Name="Colour Chips"><Group Byte="0">Colour</Group><Capability Min="0" Max="9">White</Capability><Capability Min="10" Max="144">Colour effects</Capability><Capability Min="145" Max="199">Colour rotation CW slow to fast</Capability><Capability Min="200" Max="255">Colour rotation CCW slow to fast</Capability></Channel>
+ <Channel Name="Turntable"><Group Byte="0">Effect</Group><Capability Min="0" Max="127">0-360</Capability><Capability Min="128" Max="191">CW slow to fast</Capability><Capability Min="192" Max="255">CCW slow to fast</Capability></Channel>
+ <Channel Name="Macro"><Group Byte="0">Effect</Group><Capability Min="0" Max="50">Manual channels valid</Capability><Capability Min="51" Max="150">Auto</Capability><Capability Min="151" Max="250">Sound</Capability><Capability Min="251" Max="255">Reset</Capability></Channel>
+ <Mode Name="8 Channel">
+  <Channel Number="0">Pan</Channel><Channel Number="1">Tilt</Channel><Channel Number="2">XY Speed</Channel><Channel Number="3">Dimmer</Channel><Channel Number="4">Strobe</Channel><Channel Number="5">Colour Chips</Channel><Channel Number="6">Turntable</Channel><Channel Number="7">Macro</Channel>
+ </Mode>
+ <Physical><Bulb Type="LED" Lumens="0" ColourTemperature="0" /><Dimensions Weight="0" Width="0" Height="0" Depth="0" /><Lens Name="Other" DegreesMin="0" DegreesMax="0" /><Focus Type="Fixed" PanMax="540" TiltMax="270" /><Technical PowerConsumption="0" DmxConnector="3-pin" /></Physical>
+</FixtureDefinition>
